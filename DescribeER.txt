@@ -1,0 +1,19 @@
+Week 3 – Activity 3: Describe ER
+Scenario
+
+This ER diagram represents a university course management system. It stores information about students, enrolments, lectures, lecturers, and subjects. Students enrol in lectures, while lecturers teach lectures related to different subjects.
+
+1. Additional Attributes
+
+I would add:
+
+Student: Email
+Enrollment: Enrollment_status
+Lecturer: Phone_number
+
+2. Relationships
+
+Student – Enrollment – Lecture: Many-to-Many (M). A student can enrol in multiple lectures, and a lecture can have multiple students.
+Lecturer – Lecture – Subject: Many-to-Many (M). A lecturer can teach multiple lectures, and a subject can have multiple lectures.
+
+Overall, the ER diagram helps organise student enrolment and academic information in a university system.
