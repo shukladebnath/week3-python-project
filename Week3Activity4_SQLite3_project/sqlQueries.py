@@ -27,7 +27,7 @@ print("\nQ1: Number of students registered in each course:")
 for course in results:
     print(course[0], "-", course[1], "students")
 
-# Q2: List the names and student IDs of students who have enrolled in more than one course.
+# Q2: List the names and student IDs of students who have enrolled in more than one Course.
 
 cursor.execute("""
     SELECT

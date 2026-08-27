@@ -1,7 +1,7 @@
 import sqlite3
 
 
-# Create a connection to the SQLite database
+# Create a connection to the SQLite Database
 def create_connection():
     conn = sqlite3.connect("university.db")
     return conn

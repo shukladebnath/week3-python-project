@@ -6,7 +6,7 @@ def create_connection():
     return conn
 
 
-# Insert lecturer data
+# Insert Lecturer Data
 def insert_lecturers():
     conn = create_connection()
     cursor = conn.cursor()
